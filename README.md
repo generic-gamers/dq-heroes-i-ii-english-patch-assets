@@ -15,7 +15,7 @@ A file's name is the SHA-256 of its complete content, so both editions share one
 
 ## Using a local copy (no internet when building the patch)
 
-Clone this repository at the tag of your patch version, for example
+Clone this repository at the branch of your patch version, for example
 
 ```sh
 git clone --depth 1 --branch v2.00 https://github.com/generic-gamers/dq-heroes-i-ii-english-patch-assets
@@ -23,6 +23,8 @@ git clone --depth 1 --branch v2.00 https://github.com/generic-gamers/dq-heroes-i
 
 and run the installer with `--assets <path to the clone>`.
 
-## Tags
+## Versions
 
-Each patch version has a tag (`v2.00`, ...). The installer of a patch version downloads from its own tag, so later changes here never change an installed version.
+Each patch version has a branch (`v2.00`, ...). The installer of a patch version downloads from one fixed commit (v2.00: `1c87ac9c2ce30ecd3ec1a3ccdaeccc8bf48390bb`), so later changes here never change what an installer of that version gets.
+
+The game data is only in this repository's files. It is never attached to a Releases page, here or in the patch repository.
